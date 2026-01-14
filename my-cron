@@ -1,0 +1,1 @@
+3 * * * * /usr/local/bin/python3 /app/oneplus_script.py >> /var/log/cron.log 2>&1
